@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1196pt" height="321pt" viewBox="0.00 0.00 1196.00 321.00">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 317)">
+<title>Resources</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-317 1191.87,-317 1191.87,4 -4,4"/>
+<!-- provider -->
+<g id="node1" class="node">
+<title>provider</title>
+<polygon fill="#e8f0fe" stroke="black" points="106.31,-245 0,-245 0,-241 -4,-241 -4,-237 0,-237 0,-217 -4,-217 -4,-213 0,-213 0,-209 106.31,-209 106.31,-245"/>
+<polyline fill="none" stroke="black" points="0,-241 4,-241 4,-237 0,-237"/>
+<polyline fill="none" stroke="black" points="0,-217 4,-217 4,-213 0,-213"/>
+<text xml:space="preserve" text-anchor="middle" x="53.15" y="-230" font-family="Arial" font-size="10.00">provider "libvirt"</text>
+<text xml:space="preserve" text-anchor="middle" x="53.15" y="-218" font-family="Arial" font-size="10.00">uri = qemu:///system</text>
+</g>
+<!-- pool -->
+<g id="node2" class="node">
+<title>pool</title>
+<polygon fill="#e6f4ea" stroke="black" points="292.09,-249 157.72,-249 157.72,-205 292.09,-205 292.09,-249"/>
+<text xml:space="preserve" text-anchor="middle" x="224.9" y="-236" font-family="Arial" font-size="10.00">libvirt_pool.default</text>
+<text xml:space="preserve" text-anchor="middle" x="224.9" y="-224" font-family="Arial" font-size="10.00">Тип: dir</text>
+<text xml:space="preserve" text-anchor="middle" x="224.9" y="-212" font-family="Arial" font-size="10.00">Путь: /var/lib/libvirt/images</text>
+</g>
+<!-- provider&#45;&gt;pool -->
+<g id="edge1" class="edge">
+<title>provider-&gt;pool</title>
+<path fill="none" stroke="black" d="M106.56,-227C106.56,-227 145.76,-227 145.76,-227"/>
+<polygon fill="black" stroke="black" points="145.76,-230.5 155.76,-227 145.76,-223.5 145.76,-230.5"/>
+</g>
+<!-- ubuntu_image -->
+<g id="node3" class="node">
+<title>ubuntu_image</title>
+<polygon fill="#e6f4ea" stroke="black" points="546.53,-313 366.01,-313 366.01,-257 546.53,-257 546.53,-313"/>
+<text xml:space="preserve" text-anchor="middle" x="456.27" y="-300" font-family="Arial" font-size="10.00">libvirt_volume.ubuntu_image</text>
+<text xml:space="preserve" text-anchor="middle" x="456.27" y="-288" font-family="Arial" font-size="10.00">Источник: cloud-images.ubuntu.com</text>
+<text xml:space="preserve" text-anchor="middle" x="456.27" y="-276" font-family="Arial" font-size="10.00">Формат: qcow2</text>
+<text xml:space="preserve" text-anchor="middle" x="456.27" y="-264" font-family="Arial" font-size="10.00">Размер: ~500 МБ</text>
+</g>
+<!-- pool&#45;&gt;ubuntu_image -->
+<g id="edge2" class="edge">
+<title>pool-&gt;ubuntu_image</title>
+<path fill="none" stroke="black" d="M292.44,-238.5C332.64,-238.5 375.87,-238.5 375.87,-238.5 375.87,-238.5 375.87,-245.1 375.87,-245.1"/>
+<polygon fill="black" stroke="black" points="372.37,-245.1 375.87,-255.1 379.37,-245.1 372.37,-245.1"/>
+</g>
+<!-- vm_disk -->
+<g id="node4" class="node">
+<title>vm_disk</title>
+<polygon fill="#e6f4ea" stroke="black" points="785.36,-228 642.07,-228 642.07,-184 785.36,-184 785.36,-228"/>
+<text xml:space="preserve" text-anchor="middle" x="713.71" y="-215" font-family="Arial" font-size="10.00">libvirt_volume.vm_disk</text>
+<text xml:space="preserve" text-anchor="middle" x="713.71" y="-203" font-family="Arial" font-size="10.00">Базовый том: ubuntu_image</text>
+<text xml:space="preserve" text-anchor="middle" x="713.71" y="-191" font-family="Arial" font-size="10.00">Размер: 10 ГБ</text>
+</g>
+<!-- pool&#45;&gt;vm_disk -->
+<g id="edge4" class="edge">
+<title>pool-&gt;vm_disk</title>
+<path fill="none" stroke="black" d="M292.36,-216.5C292.36,-216.5 630.28,-216.5 630.28,-216.5"/>
+<polygon fill="black" stroke="black" points="630.28,-220 640.28,-216.5 630.28,-213 630.28,-220"/>
+</g>
+<!-- cloudinit -->
+<g id="node5" class="node">
+<title>cloudinit</title>
+<polygon fill="#e6f4ea" stroke="black" points="525.96,-127 386.58,-127 386.58,-83 525.96,-83 525.96,-127"/>
+<text xml:space="preserve" text-anchor="middle" x="456.27" y="-114" font-family="Arial" font-size="10.00">libvirt_cloudinit_disk.vm_init</text>
+<text xml:space="preserve" text-anchor="middle" x="456.27" y="-102" font-family="Arial" font-size="10.00">Тип: ISO (mkisofs)</text>
+<text xml:space="preserve" text-anchor="middle" x="456.27" y="-90" font-family="Arial" font-size="10.00">user_data: cloud-init.yaml</text>
+</g>
+<!-- pool&#45;&gt;cloudinit -->
+<g id="edge5" class="edge">
+<title>pool-&gt;cloudinit</title>
+<path fill="none" stroke="black" d="M292.33,-210.75C360.5,-210.75 455.87,-210.75 455.87,-210.75 455.87,-210.75 455.87,-138.94 455.87,-138.94"/>
+<polygon fill="black" stroke="black" points="459.37,-138.94 455.87,-128.94 452.37,-138.94 459.37,-138.94"/>
+</g>
+<!-- vm -->
+<g id="node6" class="node">
+<title>vm</title>
+<polygon fill="#e6f4ea" stroke="black" points="1019.29,-196 874.39,-196 874.39,-140 1019.29,-140 1019.29,-196"/>
+<text xml:space="preserve" text-anchor="middle" x="946.84" y="-183" font-family="Arial" font-size="10.00">libvirt_domain.vm</text>
+<text xml:space="preserve" text-anchor="middle" x="946.84" y="-171" font-family="Arial" font-size="10.00">Имя: terraform-homework-vm</text>
+<text xml:space="preserve" text-anchor="middle" x="946.84" y="-159" font-family="Arial" font-size="10.00">vCPU: 2 | RAM: 2 ГБ</text>
+<text xml:space="preserve" text-anchor="middle" x="946.84" y="-147" font-family="Arial" font-size="10.00">Сеть: default (NAT)</text>
+</g>
+<!-- pool&#45;&gt;vm -->
+<g id="edge8" class="edge">
+<title>pool-&gt;vm</title>
+<path fill="none" stroke="black" d="M224.87,-204.54C224.87,-188.35 224.87,-169.33 224.87,-169.33 224.87,-169.33 862.46,-169.33 862.46,-169.33"/>
+<polygon fill="black" stroke="black" points="862.46,-172.83 872.46,-169.33 862.46,-165.83 862.46,-172.83"/>
+</g>
+<!-- ubuntu_image&#45;&gt;vm_disk -->
+<g id="edge3" class="edge">
+<title>ubuntu_image-&gt;vm_disk</title>
+<path fill="none" stroke="black" d="M535.87,-256.56C535.87,-239.96 535.87,-222.25 535.87,-222.25 535.87,-222.25 630.12,-222.25 630.12,-222.25"/>
+<polygon fill="black" stroke="black" points="630.12,-225.75 640.12,-222.25 630.12,-218.75 630.12,-225.75"/>
+<text xml:space="preserve" text-anchor="middle" x="594.3" y="-275.7" font-family="Arial" font-size="9.00">base_volume_id</text>
+</g>
+<!-- vm_disk&#45;&gt;vm -->
+<g id="edge9" class="edge">
+<title>vm_disk-&gt;vm</title>
+<path fill="none" stroke="black" d="M785.56,-190C785.56,-190 862.51,-190 862.51,-190"/>
+<polygon fill="black" stroke="black" points="862.51,-193.5 872.51,-190 862.51,-186.5 862.51,-193.5"/>
+<text xml:space="preserve" text-anchor="middle" x="829.87" y="-205.7" font-family="Arial" font-size="9.00">volume_id</text>
+</g>
+<!-- cloudinit&#45;&gt;vm -->
+<g id="edge10" class="edge">
+<title>cloudinit-&gt;vm</title>
+<path fill="none" stroke="black" d="M526.3,-119C661.85,-119 946.87,-119 946.87,-119 946.87,-119 946.87,-128.27 946.87,-128.27"/>
+<polygon fill="black" stroke="black" points="943.37,-128.27 946.87,-138.27 950.37,-128.27 943.37,-128.27"/>
+<text xml:space="preserve" text-anchor="middle" x="713.71" y="-132.7" font-family="Arial" font-size="9.00">cloudinit</text>
+</g>
+<!-- output_ip -->
+<g id="node10" class="node">
+<title>output_ip</title>
+<ellipse fill="#fff3e0" stroke="black" cx="1119.08" cy="-208" rx="68.79" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="1119.08" y="-205" font-family="Arial" font-size="10.00">output.vm_ip_address</text>
+</g>
+<!-- vm&#45;&gt;output_ip -->
+<g id="edge12" class="edge">
+<title>vm-&gt;output_ip</title>
+<path fill="none" stroke="black" d="M1019.66,-168.5C1040.59,-168.5 1057.87,-168.5 1057.87,-168.5 1057.87,-168.5 1057.87,-188.11 1057.87,-188.11"/>
+<polygon fill="black" stroke="black" points="1054.37,-188.11 1057.87,-198.11 1061.37,-188.11 1054.37,-188.11"/>
+</g>
+<!-- output_name -->
+<g id="node11" class="node">
+<title>output_name</title>
+<ellipse fill="#fff3e0" stroke="black" cx="1119.08" cy="-129" rx="54.41" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="1119.08" y="-126" font-family="Arial" font-size="10.00">output.vm_name</text>
+</g>
+<!-- vm&#45;&gt;output_name -->
+<g id="edge13" class="edge">
+<title>vm-&gt;output_name</title>
+<path fill="none" stroke="black" d="M1019.39,-143.5C1019.39,-143.5 1073.57,-143.5 1073.57,-143.5"/>
+<polygon fill="black" stroke="black" points="1073.57,-147 1083.57,-143.5 1073.57,-140 1073.57,-147"/>
+</g>
+<!-- network -->
+<g id="node7" class="node">
+<title>network</title>
+<polygon fill="#fff9c4" stroke="black" stroke-dasharray="5,2" points="773.42,-44 654.01,-44 654.01,0 773.42,0 773.42,-44"/>
+<text xml:space="preserve" text-anchor="middle" x="713.71" y="-31" font-family="Arial" font-size="10.00">libvirt_network.default</text>
+<text xml:space="preserve" text-anchor="middle" x="713.71" y="-19" font-family="Arial" font-size="10.00">(автоматически)</text>
+<text xml:space="preserve" text-anchor="middle" x="713.71" y="-7" font-family="Arial" font-size="10.00">NAT: 192.168.122.0/24</text>
+</g>
+<!-- network&#45;&gt;vm -->
+<g id="edge11" class="edge">
+<title>network-&gt;vm</title>
+<path fill="none" stroke="black" d="M713.87,-44.21C713.87,-81.97 713.87,-154.67 713.87,-154.67 713.87,-154.67 862.57,-154.67 862.57,-154.67"/>
+<polygon fill="black" stroke="black" points="862.57,-158.17 872.57,-154.67 862.57,-151.17 862.57,-158.17"/>
+<text xml:space="preserve" text-anchor="middle" x="829.87" y="-24.7" font-family="Arial" font-size="9.00">network_name</text>
+</g>
+<!-- template -->
+<g id="node8" class="node">
+<title>template</title>
+<polygon fill="#f3e5f5" stroke="black" points="290,-123 153.81,-123 153.81,-87 296,-87 296,-117 290,-123"/>
+<polyline fill="none" stroke="black" points="290,-123 290,-117"/>
+<polyline fill="none" stroke="black" points="296,-117 290,-117"/>
+<text xml:space="preserve" text-anchor="middle" x="224.9" y="-108" font-family="Arial" font-size="10.00">data.template_file.user_data</text>
+<text xml:space="preserve" text-anchor="middle" x="224.9" y="-96" font-family="Arial" font-size="10.00">Шаблон: cloud-init.yaml</text>
+</g>
+<!-- template&#45;&gt;cloudinit -->
+<g id="edge7" class="edge">
+<title>template-&gt;cloudinit</title>
+<path fill="none" stroke="black" d="M296.21,-105C296.21,-105 374.88,-105 374.88,-105"/>
+<polygon fill="black" stroke="black" points="374.88,-108.5 384.88,-105 374.88,-101.5 374.88,-108.5"/>
+<text xml:space="preserve" text-anchor="middle" x="331.01" y="-107.7" font-family="Arial" font-size="9.00">рендерит</text>
+</g>
+<!-- ssh -->
+<g id="node9" class="node">
+<title>ssh</title>
+<polygon fill="#f3e5f5" stroke="black" points="93.37,-123 6.94,-123 6.94,-87 99.37,-87 99.37,-117 93.37,-123"/>
+<polyline fill="none" stroke="black" points="93.37,-123 93.37,-117"/>
+<polyline fill="none" stroke="black" points="99.37,-117 93.37,-117"/>
+<text xml:space="preserve" text-anchor="middle" x="53.15" y="-108" font-family="Arial" font-size="10.00">SSH-ключ</text>
+<text xml:space="preserve" text-anchor="middle" x="53.15" y="-96" font-family="Arial" font-size="10.00">~/.ssh/id_rsa.pub</text>
+</g>
+<!-- ssh&#45;&gt;template -->
+<g id="edge6" class="edge">
+<title>ssh-&gt;template</title>
+<path fill="none" stroke="black" d="M99.63,-105C99.63,-105 142.01,-105 142.01,-105"/>
+<polygon fill="black" stroke="black" points="142.01,-108.5 152.01,-105 142.01,-101.5 142.01,-108.5"/>
+<text xml:space="preserve" text-anchor="middle" x="130.06" y="-107.7" font-family="Arial" font-size="9.00">file()</text>
+</g>
+</g>
+</svg>

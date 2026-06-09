@@ -1,0 +1,165 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="930pt" height="558pt" viewBox="0.00 0.00 930.00 558.00">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 554.02)">
+<title>Architecture</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-554.02 926.24,-554.02 926.24,4 -4,4"/>
+<g id="clust1" class="cluster">
+<title>cluster_host</title>
+<polygon fill="#e8f0fe" stroke="#4285f4" points="8,-8 8,-542.02 695,-542.02 695,-8 8,-8"/>
+<text xml:space="preserve" text-anchor="middle" x="351.5" y="-526.32" font-family="Arial" font-size="13.00">Хост-система (Windows 11 Pro)</text>
+</g>
+<g id="clust2" class="cluster">
+<title>cluster_wsl</title>
+<polygon fill="#fce8e6" stroke="#ea4335" points="16,-16 16,-426.62 579,-426.62 579,-16 16,-16"/>
+<text xml:space="preserve" text-anchor="middle" x="297.5" y="-411.82" font-family="Arial" font-size="12.00">WSL2 (Ubuntu 24.04)</text>
+</g>
+<g id="clust3" class="cluster">
+<title>cluster_libvirt</title>
+<polygon fill="#e6f4ea" stroke="#34a853" points="24,-24 24,-136.4 571,-136.4 571,-24 24,-24"/>
+<text xml:space="preserve" text-anchor="middle" x="297.5" y="-121.6" font-family="Arial" font-size="12.00">KVM/libvirt</text>
+</g>
+<!-- terraform -->
+<g id="node1" class="node">
+<title>terraform</title>
+<path fill="none" stroke="#ea4335" d="M473.29,-376.91C473.29,-376.91 463.43,-387.46 463.43,-387.46 459.34,-391.84 449.24,-396.22 443.24,-396.22 443.24,-396.22 414.76,-396.22 414.76,-396.22 408.76,-396.22 398.66,-391.84 394.57,-387.46 394.57,-387.46 384.71,-376.91 384.71,-376.91 380.61,-372.52 380.61,-363.75 384.71,-359.37 384.71,-359.37 394.57,-348.82 394.57,-348.82 398.66,-344.43 408.76,-340.05 414.76,-340.05 414.76,-340.05 443.24,-340.05 443.24,-340.05 449.24,-340.05 459.34,-344.43 463.43,-348.82 463.43,-348.82 473.29,-359.37 473.29,-359.37 477.39,-363.75 477.39,-372.52 473.29,-376.91"/>
+<text xml:space="preserve" text-anchor="middle" x="429" y="-371.44" font-family="Arial" font-size="11.00">Terraform</text>
+<text xml:space="preserve" text-anchor="middle" x="429" y="-358.24" font-family="Arial" font-size="11.00">v1.12.2</text>
+</g>
+<!-- libvirt_api -->
+<g id="node2" class="node">
+<title>libvirt_api</title>
+<polygon fill="none" stroke="#ea4335" points="477.95,-245.72 380.05,-245.72 380.05,-241.72 376.05,-241.72 376.05,-237.72 380.05,-237.72 380.05,-217.72 376.05,-217.72 376.05,-213.72 380.05,-213.72 380.05,-209.72 477.95,-209.72 477.95,-245.72"/>
+<polyline fill="none" stroke="#ea4335" points="380.05,-241.72 384.05,-241.72 384.05,-237.72 380.05,-237.72"/>
+<polyline fill="none" stroke="#ea4335" points="380.05,-217.72 384.05,-217.72 384.05,-213.72 380.05,-213.72"/>
+<text xml:space="preserve" text-anchor="middle" x="429" y="-231.02" font-family="Arial" font-size="11.00">libvirt API</text>
+<text xml:space="preserve" text-anchor="middle" x="429" y="-217.82" font-family="Arial" font-size="11.00">(qemu:///system)</text>
+</g>
+<!-- terraform&#45;&gt;libvirt_api -->
+<g id="edge3" class="edge">
+<title>terraform-&gt;libvirt_api</title>
+<path fill="none" stroke="#ea4335" d="M412.68,-339.72C412.68,-339.72 412.68,-257.36 412.68,-257.36"/>
+<polygon fill="#ea4335" stroke="#ea4335" points="416.18,-257.36 412.68,-247.36 409.18,-257.36 416.18,-257.36"/>
+<text xml:space="preserve" text-anchor="middle" x="464.62" y="-302.95" font-family="Times,serif" font-size="9.00">3. terraform apply</text>
+<text xml:space="preserve" text-anchor="middle" x="464.62" y="-292.15" font-family="Times,serif" font-size="9.00">(создаёт ресурсы)</text>
+</g>
+<!-- provider_registry -->
+<g id="node8" class="node">
+<title>provider_registry</title>
+<path fill="none" stroke="#f9a825" d="M921.08,-254.5C921.08,-257.78 881.6,-260.45 833,-260.45 784.4,-260.45 744.92,-257.78 744.92,-254.5 744.92,-254.5 744.92,-200.95 744.92,-200.95 744.92,-197.67 784.4,-195 833,-195 881.6,-195 921.08,-197.67 921.08,-200.95 921.08,-200.95 921.08,-254.5 921.08,-254.5"/>
+<path fill="none" stroke="#f9a825" d="M921.08,-254.5C921.08,-251.22 881.6,-248.55 833,-248.55 784.4,-248.55 744.92,-251.22 744.92,-254.5"/>
+<text xml:space="preserve" text-anchor="middle" x="833" y="-237.62" font-family="Arial" font-size="11.00">Реестр провайдеров</text>
+<text xml:space="preserve" text-anchor="middle" x="833" y="-224.42" font-family="Arial" font-size="11.00">Яндекс Зеркало</text>
+<text xml:space="preserve" text-anchor="middle" x="833" y="-211.22" font-family="Arial" font-size="11.00">terraform-mirror.yandexcloud.net</text>
+</g>
+<!-- terraform&#45;&gt;provider_registry -->
+<g id="edge2" class="edge">
+<title>terraform-&gt;provider_registry</title>
+<path fill="none" stroke="#4285f4" d="M445.32,-339.68C445.32,-305.58 445.32,-253 445.32,-253 445.32,-253 733.03,-253 733.03,-253"/>
+<polygon fill="#4285f4" stroke="#4285f4" points="733.03,-256.5 743.03,-253 733.03,-249.5 733.03,-256.5"/>
+<text xml:space="preserve" text-anchor="middle" x="877.62" y="-302.95" font-family="Times,serif" font-size="9.00">2. terraform init</text>
+<text xml:space="preserve" text-anchor="middle" x="877.62" y="-292.15" font-family="Times,serif" font-size="9.00">(скачивает провайдер)</text>
+</g>
+<!-- network -->
+<g id="node3" class="node">
+<title>network</title>
+<path fill="none" stroke="#34a853" d="M163.56,-87C163.56,-87 44.44,-87 44.44,-87 38.44,-87 32.44,-81 32.44,-75 32.44,-75 32.44,-63 32.44,-63 32.44,-57 38.44,-51 44.44,-51 44.44,-51 163.56,-51 163.56,-51 169.56,-51 175.56,-57 175.56,-63 175.56,-63 175.56,-75 175.56,-75 175.56,-81 169.56,-87 163.56,-87"/>
+<text xml:space="preserve" text-anchor="middle" x="104" y="-72.3" font-family="Arial" font-size="11.00">Виртуальная сеть (NAT)</text>
+<text xml:space="preserve" text-anchor="middle" x="104" y="-59.1" font-family="Arial" font-size="11.00">virbr0: 192.168.122.0/24</text>
+</g>
+<!-- libvirt_api&#45;&gt;network -->
+<g id="edge5" class="edge">
+<title>libvirt_api-&gt;network</title>
+<path fill="none" stroke="black" d="M379.64,-234C288.72,-234 104,-234 104,-234 104,-234 104,-98.8 104,-98.8"/>
+<polygon fill="black" stroke="black" points="107.5,-98.8 104,-88.8 100.5,-98.8 107.5,-98.8"/>
+<text xml:space="preserve" text-anchor="middle" x="309.75" y="-152.5" font-family="Times,serif" font-size="9.00">настраивает</text>
+</g>
+<!-- pool -->
+<g id="node4" class="node">
+<title>pool</title>
+<path fill="none" stroke="#34a853" d="M336.82,-92.8C336.82,-92.8 245.18,-92.8 245.18,-92.8 239.18,-92.8 233.18,-86.8 233.18,-80.8 233.18,-80.8 233.18,-57.2 233.18,-57.2 233.18,-51.2 239.18,-45.2 245.18,-45.2 245.18,-45.2 336.82,-45.2 336.82,-45.2 342.82,-45.2 348.82,-51.2 348.82,-57.2 348.82,-57.2 348.82,-80.8 348.82,-80.8 348.82,-86.8 342.82,-92.8 336.82,-92.8"/>
+<text xml:space="preserve" text-anchor="middle" x="291" y="-78.9" font-family="Arial" font-size="11.00">Пул хранения</text>
+<text xml:space="preserve" text-anchor="middle" x="291" y="-65.7" font-family="Arial" font-size="11.00">default</text>
+<text xml:space="preserve" text-anchor="middle" x="291" y="-52.5" font-family="Arial" font-size="11.00">/var/lib/libvirt/images</text>
+</g>
+<!-- libvirt_api&#45;&gt;pool -->
+<g id="edge4" class="edge">
+<title>libvirt_api-&gt;pool</title>
+<path fill="none" stroke="black" d="M379.75,-222C359.95,-222 341.72,-222 341.72,-222 341.72,-222 341.72,-104.76 341.72,-104.76"/>
+<polygon fill="black" stroke="black" points="345.22,-104.76 341.72,-94.76 338.22,-104.76 345.22,-104.76"/>
+<text xml:space="preserve" text-anchor="middle" x="413.75" y="-152.5" font-family="Times,serif" font-size="9.00">создаёт</text>
+</g>
+<!-- vm -->
+<g id="node5" class="node">
+<title>vm</title>
+<polygon fill="none" stroke="#34a853" points="562.99,-106 411.01,-106 407.01,-102 407.01,-32 558.99,-32 562.99,-36 562.99,-106"/>
+<polyline fill="none" stroke="#34a853" points="558.99,-102 407.01,-102"/>
+<polyline fill="none" stroke="#34a853" points="558.99,-102 558.99,-32"/>
+<polyline fill="none" stroke="#34a853" points="558.99,-102 562.99,-106"/>
+<text xml:space="preserve" text-anchor="middle" x="485" y="-92.1" font-family="Arial" font-size="11.00">Виртуальная машина</text>
+<text xml:space="preserve" text-anchor="middle" x="485" y="-78.9" font-family="Arial" font-size="11.00">terraform-homework-vm</text>
+<text xml:space="preserve" text-anchor="middle" x="485" y="-65.7" font-family="Arial" font-size="11.00">2 vCPU / 2 GB RAM / 10 GB</text>
+<text xml:space="preserve" text-anchor="middle" x="485" y="-52.5" font-family="Arial" font-size="11.00">Ubuntu 22.04</text>
+<text xml:space="preserve" text-anchor="middle" x="485" y="-39.3" font-family="Arial" font-size="11.00">IP: 192.168.122.178</text>
+</g>
+<!-- libvirt_api&#45;&gt;vm -->
+<g id="edge7" class="edge">
+<title>libvirt_api-&gt;vm</title>
+<path fill="none" stroke="black" stroke-width="2" d="M442.48,-209.52C442.48,-209.52 442.48,-119.23 442.48,-119.23"/>
+<polygon fill="black" stroke="black" stroke-width="2" points="445.98,-119.23 442.48,-109.23 438.98,-119.23 445.98,-119.23"/>
+<text xml:space="preserve" text-anchor="middle" x="514.38" y="-152.5" font-family="Times,serif" font-size="9.00">создаёт ВМ</text>
+</g>
+<!-- ubuntu_cloud -->
+<g id="node9" class="node">
+<title>ubuntu_cloud</title>
+<path fill="none" stroke="#f9a825" d="M846.58,-88.35C846.58,-90.72 814.5,-92.65 775,-92.65 735.5,-92.65 703.42,-90.72 703.42,-88.35 703.42,-88.35 703.42,-49.65 703.42,-49.65 703.42,-47.28 735.5,-45.35 775,-45.35 814.5,-45.35 846.58,-47.28 846.58,-49.65 846.58,-49.65 846.58,-88.35 846.58,-88.35"/>
+<path fill="none" stroke="#f9a825" d="M846.58,-88.35C846.58,-85.98 814.5,-84.05 775,-84.05 735.5,-84.05 703.42,-85.98 703.42,-88.35"/>
+<text xml:space="preserve" text-anchor="middle" x="775" y="-72.3" font-family="Arial" font-size="11.00">Облачные образы Ubuntu</text>
+<text xml:space="preserve" text-anchor="middle" x="775" y="-59.1" font-family="Arial" font-size="11.00">cloud-images.ubuntu.com</text>
+</g>
+<!-- libvirt_api&#45;&gt;ubuntu_cloud -->
+<g id="edge6" class="edge">
+<title>libvirt_api-&gt;ubuntu_cloud</title>
+<path fill="none" stroke="black" stroke-dasharray="5,2" d="M478.42,-228C520.77,-228 574.98,-228 574.98,-228 574.98,-228 574.98,-69 574.98,-69 574.98,-69 691.56,-69 691.56,-69"/>
+<polygon fill="black" stroke="black" points="691.56,-72.5 701.56,-69 691.56,-65.5 691.56,-72.5"/>
+<text xml:space="preserve" text-anchor="middle" x="807.62" y="-152.5" font-family="Times,serif" font-size="9.00">скачивает образ</text>
+</g>
+<!-- user -->
+<g id="node6" class="node">
+<title>user</title>
+<path fill="none" stroke="#fb8c00" d="M322.62,-510.42C322.62,-510.42 241.38,-510.42 241.38,-510.42 235.38,-510.42 229.38,-504.42 229.38,-498.42 229.38,-498.42 229.38,-486.42 229.38,-486.42 229.38,-480.42 235.38,-474.42 241.38,-474.42 241.38,-474.42 322.62,-474.42 322.62,-474.42 328.62,-474.42 334.62,-480.42 334.62,-486.42 334.62,-486.42 334.62,-498.42 334.62,-498.42 334.62,-504.42 328.62,-510.42 322.62,-510.42"/>
+<text xml:space="preserve" text-anchor="middle" x="282" y="-495.72" font-family="Arial" font-size="11.00">Пользователь</text>
+<text xml:space="preserve" text-anchor="middle" x="282" y="-482.52" font-family="Arial" font-size="11.00">(терминал WSL2)</text>
+</g>
+<!-- user&#45;&gt;terraform -->
+<g id="edge1" class="edge">
+<title>user-&gt;terraform</title>
+<path fill="none" stroke="black" d="M335.07,-492C377.18,-492 429,-492 429,-492 429,-492 429,-408.07 429,-408.07"/>
+<polygon fill="black" stroke="black" points="432.5,-408.07 429,-398.07 425.5,-408.07 432.5,-408.07"/>
+<text xml:space="preserve" text-anchor="middle" x="376.12" y="-437.32" font-family="Times,serif" font-size="9.00">1. Пишет .tf файлы</text>
+</g>
+<!-- user&#45;&gt;vm -->
+<g id="edge9" class="edge">
+<title>user-&gt;vm</title>
+<path fill="none" stroke="#fb8c00" stroke-width="2" d="M283.9,-473.98C283.9,-396.2 283.9,-99 283.9,-99 283.9,-99 393.65,-99 393.65,-99"/>
+<polygon fill="#fb8c00" stroke="#fb8c00" stroke-width="2" points="393.65,-102.5 403.65,-99 393.65,-95.5 393.65,-102.5"/>
+<text xml:space="preserve" text-anchor="middle" x="279.4" y="-302.95" font-family="Times,serif" font-size="9.00">5. ssh ubuntu@192.168.122.178</text>
+<text xml:space="preserve" text-anchor="middle" x="279.4" y="-292.15" font-family="Times,serif" font-size="9.00">(подключается)</text>
+</g>
+<!-- ssh_key -->
+<g id="node7" class="node">
+<title>ssh_key</title>
+<polygon fill="none" stroke="#9c27b0" points="681.04,-245.72 586.96,-245.72 586.96,-209.72 687.04,-209.72 687.04,-239.72 681.04,-245.72"/>
+<polyline fill="none" stroke="#9c27b0" points="681.04,-245.72 681.04,-239.72"/>
+<polyline fill="none" stroke="#9c27b0" points="687.04,-239.72 681.04,-239.72"/>
+<text xml:space="preserve" text-anchor="middle" x="637" y="-231.02" font-family="Arial" font-size="11.00">SSH-ключ</text>
+<text xml:space="preserve" text-anchor="middle" x="637" y="-217.82" font-family="Arial" font-size="11.00">~/.ssh/id_rsa.pub</text>
+</g>
+<!-- ssh_key&#45;&gt;vm -->
+<g id="edge8" class="edge">
+<title>ssh_key-&gt;vm</title>
+<path fill="none" stroke="#9c27b0" d="M637,-209.28C637,-173.69 637,-99 637,-99 637,-99 574.74,-99 574.74,-99"/>
+<polygon fill="#9c27b0" stroke="#9c27b0" points="574.74,-95.5 564.74,-99 574.74,-102.5 574.74,-95.5"/>
+<text xml:space="preserve" text-anchor="middle" x="646.87" y="-157.9" font-family="Times,serif" font-size="9.00">4. SSH-доступ</text>
+<text xml:space="preserve" text-anchor="middle" x="646.87" y="-147.1" font-family="Times,serif" font-size="9.00">(через cloud-init)</text>
+</g>
+</g>
+</svg>

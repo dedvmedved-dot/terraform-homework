@@ -1,0 +1,254 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="234pt" height="1440pt" viewBox="0.00 0.00 234.00 1440.00">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 1435.6)">
+<title>TerraformWorkflow</title>
+<polygon fill="white" stroke="none" points="-4,4 -4,-1435.6 230,-1435.6 230,4 -4,4"/>
+<g id="clust1" class="cluster">
+<title>cluster_init</title>
+<polygon fill="#fce8e6" stroke="black" points="11,-1062.4 11,-1368.6 177,-1368.6 177,-1062.4 11,-1062.4"/>
+<text xml:space="preserve" text-anchor="middle" x="94" y="-1352.9" font-family="Arial" font-size="13.00">terraform init</text>
+</g>
+<g id="clust2" class="cluster">
+<title>cluster_plan</title>
+<polygon fill="#e6f4ea" stroke="black" points="13,-724 13,-1043.4 175,-1043.4 175,-724 13,-724"/>
+<text xml:space="preserve" text-anchor="middle" x="94" y="-1027.7" font-family="Arial" font-size="13.00">terraform plan</text>
+</g>
+<g id="clust3" class="cluster">
+<title>cluster_apply</title>
+<polygon fill="#fff3e0" stroke="black" points="8,-118.4 8,-705 180,-705 180,-118.4 8,-118.4"/>
+<text xml:space="preserve" text-anchor="middle" x="94" y="-689.3" font-family="Arial" font-size="13.00">terraform apply</text>
+</g>
+<g id="clust4" class="cluster">
+<title>cluster_destroy</title>
+<polygon fill="#ffebee" stroke="black" points="12,-8 12,-83.6 218,-83.6 218,-8 12,-8"/>
+<text xml:space="preserve" text-anchor="middle" x="115" y="-67.9" font-family="Arial" font-size="13.00">terraform destroy (опционально)</text>
+</g>
+<!-- start -->
+<g id="node1" class="node">
+<title>start</title>
+<ellipse fill="#e8f0fe" stroke="black" cx="94" cy="-1413.6" rx="28.81" ry="18"/>
+<text xml:space="preserve" text-anchor="middle" x="94" y="-1410.3" font-family="Arial" font-size="11.00">Старт</text>
+</g>
+<!-- read_config -->
+<g id="node2" class="node">
+<title>read_config</title>
+<path fill="none" stroke="black" d="M139.52,-1337C139.52,-1337 48.48,-1337 48.48,-1337 42.48,-1337 36.48,-1331 36.48,-1325 36.48,-1325 36.48,-1313 36.48,-1313 36.48,-1307 42.48,-1301 48.48,-1301 48.48,-1301 139.52,-1301 139.52,-1301 145.52,-1301 151.52,-1307 151.52,-1313 151.52,-1313 151.52,-1325 151.52,-1325 151.52,-1331 145.52,-1337 139.52,-1337"/>
+<text xml:space="preserve" text-anchor="middle" x="94" y="-1322.3" font-family="Arial" font-size="11.00">Читает main.tf</text>
+<text xml:space="preserve" text-anchor="middle" x="94" y="-1309.1" font-family="Arial" font-size="11.00">(required_providers)</text>
+</g>
+<!-- start&#45;&gt;read_config -->
+<g id="edge1" class="edge">
+<title>start-&gt;read_config</title>
+<path fill="none" stroke="black" d="M94,-1395.36C94,-1395.36 94,-1348.7 94,-1348.7"/>
+<polygon fill="black" stroke="black" points="97.5,-1348.7 94,-1338.7 90.5,-1348.7 97.5,-1348.7"/>
+</g>
+<!-- check_registry -->
+<g id="node3" class="node">
+<title>check_registry</title>
+<path fill="none" stroke="black" d="M137.98,-1264C137.98,-1264 50.02,-1264 50.02,-1264 44.02,-1264 38.02,-1258 38.02,-1252 38.02,-1252 38.02,-1240 38.02,-1240 38.02,-1234 44.02,-1228 50.02,-1228 50.02,-1228 137.98,-1228 137.98,-1228 143.98,-1228 149.98,-1234 149.98,-1240 149.98,-1240 149.98,-1252 149.98,-1252 149.98,-1258 143.98,-1264 137.98,-1264"/>
+<text xml:space="preserve" text-anchor="middle" x="94" y="-1249.3" font-family="Arial" font-size="11.00">Проверяет реестр</text>
+<text xml:space="preserve" text-anchor="middle" x="94" y="-1236.1" font-family="Arial" font-size="11.00">(зеркало Яндекса)</text>
+</g>
+<!-- read_config&#45;&gt;check_registry -->
+<g id="edge2" class="edge">
+<title>read_config-&gt;check_registry</title>
+<path fill="none" stroke="black" d="M94,-1300.58C94,-1300.58 94,-1275.93 94,-1275.93"/>
+<polygon fill="black" stroke="black" points="97.5,-1275.93 94,-1265.93 90.5,-1275.93 97.5,-1275.93"/>
+</g>
+<!-- download_providers -->
+<g id="node4" class="node">
+<title>download_providers</title>
+<path fill="none" stroke="black" d="M156.34,-1191C156.34,-1191 31.66,-1191 31.66,-1191 25.66,-1191 19.66,-1185 19.66,-1179 19.66,-1179 19.66,-1155.4 19.66,-1155.4 19.66,-1149.4 25.66,-1143.4 31.66,-1143.4 31.66,-1143.4 156.34,-1143.4 156.34,-1143.4 162.34,-1143.4 168.34,-1149.4 168.34,-1155.4 168.34,-1155.4 168.34,-1179 168.34,-1179 168.34,-1185 162.34,-1191 156.34,-1191"/>
+<text xml:space="preserve" text-anchor="middle" x="94" y="-1177.1" font-family="Arial" font-size="11.00">Скачивает провайдеры:</text>
+<text xml:space="preserve" text-anchor="middle" x="94" y="-1163.9" font-family="Arial" font-size="11.00">- dmacvicar/libvirt v0.7.1</text>
+<text xml:space="preserve" text-anchor="middle" x="94" y="-1150.7" font-family="Arial" font-size="11.00">- hashicorp/template v2.2.0</text>
+</g>
+<!-- check_registry&#45;&gt;download_providers -->
+<g id="edge3" class="edge">
+<title>check_registry-&gt;download_providers</title>
+<path fill="none" stroke="black" d="M94,-1227.72C94,-1227.72 94,-1202.86 94,-1202.86"/>
+<polygon fill="black" stroke="black" points="97.5,-1202.86 94,-1192.86 90.5,-1202.86 97.5,-1202.86"/>
+</g>
+<!-- create_lock -->
+<g id="node5" class="node">
+<title>create_lock</title>
+<path fill="none" stroke="black" d="M156.63,-1106.4C156.63,-1106.4 31.37,-1106.4 31.37,-1106.4 25.37,-1106.4 19.37,-1100.4 19.37,-1094.4 19.37,-1094.4 19.37,-1082.4 19.37,-1082.4 19.37,-1076.4 25.37,-1070.4 31.37,-1070.4 31.37,-1070.4 156.63,-1070.4 156.63,-1070.4 162.63,-1070.4 168.63,-1076.4 168.63,-1082.4 168.63,-1082.4 168.63,-1094.4 168.63,-1094.4 168.63,-1100.4 162.63,-1106.4 156.63,-1106.4"/>
+<text xml:space="preserve" text-anchor="middle" x="94" y="-1085.1" font-family="Arial" font-size="11.00">Создаёт .terraform.lock.hcl</text>
+</g>
+<!-- download_providers&#45;&gt;create_lock -->
+<g id="edge4" class="edge">
+<title>download_providers-&gt;create_lock</title>
+<path fill="none" stroke="black" d="M94,-1143.13C94,-1143.13 94,-1118.08 94,-1118.08"/>
+<polygon fill="black" stroke="black" points="97.5,-1118.08 94,-1108.08 90.5,-1118.08 97.5,-1118.08"/>
+</g>
+<!-- read_state -->
+<g id="node6" class="node">
+<title>read_state</title>
+<path fill="none" stroke="black" d="M155.4,-1011.8C155.4,-1011.8 32.6,-1011.8 32.6,-1011.8 26.6,-1011.8 20.6,-1005.8 20.6,-999.8 20.6,-999.8 20.6,-987.8 20.6,-987.8 20.6,-981.8 26.6,-975.8 32.6,-975.8 32.6,-975.8 155.4,-975.8 155.4,-975.8 161.4,-975.8 167.4,-981.8 167.4,-987.8 167.4,-987.8 167.4,-999.8 167.4,-999.8 167.4,-1005.8 161.4,-1011.8 155.4,-1011.8"/>
+<text xml:space="preserve" text-anchor="middle" x="94" y="-997.1" font-family="Arial" font-size="11.00">Читает состояние</text>
+<text xml:space="preserve" text-anchor="middle" x="94" y="-983.9" font-family="Arial" font-size="11.00">(terraform.tfstate) — пусто</text>
+</g>
+<!-- create_lock&#45;&gt;read_state -->
+<g id="edge5" class="edge">
+<title>create_lock-&gt;read_state</title>
+<path fill="none" stroke="black" d="M94,-1070.16C94,-1070.16 94,-1023.5 94,-1023.5"/>
+<polygon fill="black" stroke="black" points="97.5,-1023.5 94,-1013.5 90.5,-1023.5 97.5,-1023.5"/>
+</g>
+<!-- read_config2 -->
+<g id="node7" class="node">
+<title>read_config2</title>
+<path fill="none" stroke="black" d="M141.95,-938.8C141.95,-938.8 46.05,-938.8 46.05,-938.8 40.05,-938.8 34.05,-932.8 34.05,-926.8 34.05,-926.8 34.05,-914.8 34.05,-914.8 34.05,-908.8 40.05,-902.8 46.05,-902.8 46.05,-902.8 141.95,-902.8 141.95,-902.8 147.95,-902.8 153.95,-908.8 153.95,-914.8 153.95,-914.8 153.95,-926.8 153.95,-926.8 153.95,-932.8 147.95,-938.8 141.95,-938.8"/>
+<text xml:space="preserve" text-anchor="middle" x="94" y="-917.5" font-family="Arial" font-size="11.00">Читает все .tf файлы</text>
+</g>
+<!-- read_state&#45;&gt;read_config2 -->
+<g id="edge6" class="edge">
+<title>read_state-&gt;read_config2</title>
+<path fill="none" stroke="black" d="M94,-975.38C94,-975.38 94,-950.73 94,-950.73"/>
+<polygon fill="black" stroke="black" points="97.5,-950.73 94,-940.73 90.5,-950.73 97.5,-950.73"/>
+</g>
+<!-- compare -->
+<g id="node8" class="node">
+<title>compare</title>
+<path fill="none" stroke="black" d="M146.54,-865.8C146.54,-865.8 41.46,-865.8 41.46,-865.8 35.46,-865.8 29.46,-859.8 29.46,-853.8 29.46,-853.8 29.46,-841.8 29.46,-841.8 29.46,-835.8 35.46,-829.8 41.46,-829.8 41.46,-829.8 146.54,-829.8 146.54,-829.8 152.54,-829.8 158.54,-835.8 158.54,-841.8 158.54,-841.8 158.54,-853.8 158.54,-853.8 158.54,-859.8 152.54,-865.8 146.54,-865.8"/>
+<text xml:space="preserve" text-anchor="middle" x="94" y="-851.1" font-family="Arial" font-size="11.00">Сравнивает желаемое</text>
+<text xml:space="preserve" text-anchor="middle" x="94" y="-837.9" font-family="Arial" font-size="11.00">состояние с текущим</text>
+</g>
+<!-- read_config2&#45;&gt;compare -->
+<g id="edge7" class="edge">
+<title>read_config2-&gt;compare</title>
+<path fill="none" stroke="black" d="M94,-902.38C94,-902.38 94,-877.73 94,-877.73"/>
+<polygon fill="black" stroke="black" points="97.5,-877.73 94,-867.73 90.5,-877.73 97.5,-877.73"/>
+</g>
+<!-- show_plan -->
+<g id="node9" class="node">
+<title>show_plan</title>
+<path fill="none" stroke="black" d="M126.67,-792.8C126.67,-792.8 61.33,-792.8 61.33,-792.8 55.33,-792.8 49.33,-786.8 49.33,-780.8 49.33,-780.8 49.33,-744 49.33,-744 49.33,-738 55.33,-732 61.33,-732 61.33,-732 126.67,-732 126.67,-732 132.67,-732 138.67,-738 138.67,-744 138.67,-744 138.67,-780.8 138.67,-780.8 138.67,-786.8 132.67,-792.8 126.67,-792.8"/>
+<text xml:space="preserve" text-anchor="middle" x="94" y="-778.9" font-family="Arial" font-size="11.00">Выводит план:</text>
+<text xml:space="preserve" text-anchor="middle" x="94" y="-765.7" font-family="Arial" font-size="11.00">+5 ресурсов</text>
+<text xml:space="preserve" text-anchor="middle" x="94" y="-752.5" font-family="Arial" font-size="11.00">0 изменений</text>
+<text xml:space="preserve" text-anchor="middle" x="94" y="-739.3" font-family="Arial" font-size="11.00">0 удалений</text>
+</g>
+<!-- compare&#45;&gt;show_plan -->
+<g id="edge8" class="edge">
+<title>compare-&gt;show_plan</title>
+<path fill="none" stroke="black" d="M94,-829.69C94,-829.69 94,-804.78 94,-804.78"/>
+<polygon fill="black" stroke="black" points="97.5,-804.78 94,-794.78 90.5,-804.78 97.5,-804.78"/>
+</g>
+<!-- create_pool -->
+<g id="node10" class="node">
+<title>create_pool</title>
+<path fill="none" stroke="black" d="M154.18,-673.4C154.18,-673.4 33.82,-673.4 33.82,-673.4 27.82,-673.4 21.82,-667.4 21.82,-661.4 21.82,-661.4 21.82,-649.4 21.82,-649.4 21.82,-643.4 27.82,-637.4 33.82,-637.4 33.82,-637.4 154.18,-637.4 154.18,-637.4 160.18,-637.4 166.18,-643.4 166.18,-649.4 166.18,-649.4 166.18,-661.4 166.18,-661.4 166.18,-667.4 160.18,-673.4 154.18,-673.4"/>
+<text xml:space="preserve" text-anchor="middle" x="94" y="-652.1" font-family="Arial" font-size="11.00">1. Создаёт пул хранения</text>
+</g>
+<!-- show_plan&#45;&gt;create_pool -->
+<g id="edge9" class="edge">
+<title>show_plan-&gt;create_pool</title>
+<path fill="none" stroke="black" d="M94,-731.74C94,-731.74 94,-685.18 94,-685.18"/>
+<polygon fill="black" stroke="black" points="97.5,-685.18 94,-675.18 90.5,-685.18 97.5,-685.18"/>
+</g>
+<!-- download_image -->
+<g id="node11" class="node">
+<title>download_image</title>
+<path fill="none" stroke="black" d="M159.69,-600.4C159.69,-600.4 28.31,-600.4 28.31,-600.4 22.31,-600.4 16.31,-594.4 16.31,-588.4 16.31,-588.4 16.31,-576.4 16.31,-576.4 16.31,-570.4 22.31,-564.4 28.31,-564.4 28.31,-564.4 159.69,-564.4 159.69,-564.4 165.69,-564.4 171.69,-570.4 171.69,-576.4 171.69,-576.4 171.69,-588.4 171.69,-588.4 171.69,-594.4 165.69,-600.4 159.69,-600.4"/>
+<text xml:space="preserve" text-anchor="middle" x="94" y="-585.7" font-family="Arial" font-size="11.00">2. Скачивает образ Ubuntu</text>
+<text xml:space="preserve" text-anchor="middle" x="94" y="-572.5" font-family="Arial" font-size="11.00">(~500 МБ, ~60 сек)</text>
+</g>
+<!-- create_pool&#45;&gt;download_image -->
+<g id="edge10" class="edge">
+<title>create_pool-&gt;download_image</title>
+<path fill="none" stroke="black" d="M94,-636.98C94,-636.98 94,-612.33 94,-612.33"/>
+<polygon fill="black" stroke="black" points="97.5,-612.33 94,-602.33 90.5,-612.33 97.5,-612.33"/>
+</g>
+<!-- create_disk -->
+<g id="node12" class="node">
+<title>create_disk</title>
+<path fill="none" stroke="black" d="M145.62,-527.4C145.62,-527.4 42.38,-527.4 42.38,-527.4 36.38,-527.4 30.38,-521.4 30.38,-515.4 30.38,-515.4 30.38,-503.4 30.38,-503.4 30.38,-497.4 36.38,-491.4 42.38,-491.4 42.38,-491.4 145.62,-491.4 145.62,-491.4 151.62,-491.4 157.62,-497.4 157.62,-503.4 157.62,-503.4 157.62,-515.4 157.62,-515.4 157.62,-521.4 151.62,-527.4 145.62,-527.4"/>
+<text xml:space="preserve" text-anchor="middle" x="94" y="-512.7" font-family="Arial" font-size="11.00">3. Создаёт диск ВМ</text>
+<text xml:space="preserve" text-anchor="middle" x="94" y="-499.5" font-family="Arial" font-size="11.00">(10 ГБ, копия образа)</text>
+</g>
+<!-- download_image&#45;&gt;create_disk -->
+<g id="edge11" class="edge">
+<title>download_image-&gt;create_disk</title>
+<path fill="none" stroke="black" d="M94,-563.98C94,-563.98 94,-539.33 94,-539.33"/>
+<polygon fill="black" stroke="black" points="97.5,-539.33 94,-529.33 90.5,-539.33 97.5,-539.33"/>
+</g>
+<!-- create_cloudinit -->
+<g id="node13" class="node">
+<title>create_cloudinit</title>
+<path fill="none" stroke="black" d="M152.05,-454.4C152.05,-454.4 35.95,-454.4 35.95,-454.4 29.95,-454.4 23.95,-448.4 23.95,-442.4 23.95,-442.4 23.95,-430.4 23.95,-430.4 23.95,-424.4 29.95,-418.4 35.95,-418.4 35.95,-418.4 152.05,-418.4 152.05,-418.4 158.05,-418.4 164.05,-424.4 164.05,-430.4 164.05,-430.4 164.05,-442.4 164.05,-442.4 164.05,-448.4 158.05,-454.4 152.05,-454.4"/>
+<text xml:space="preserve" text-anchor="middle" x="94" y="-439.7" font-family="Arial" font-size="11.00">4. Создаёт cloud-init ISO</text>
+<text xml:space="preserve" text-anchor="middle" x="94" y="-426.5" font-family="Arial" font-size="11.00">(SSH-ключ, hostname)</text>
+</g>
+<!-- create_disk&#45;&gt;create_cloudinit -->
+<g id="edge12" class="edge">
+<title>create_disk-&gt;create_cloudinit</title>
+<path fill="none" stroke="black" d="M94,-490.98C94,-490.98 94,-466.33 94,-466.33"/>
+<polygon fill="black" stroke="black" points="97.5,-466.33 94,-456.33 90.5,-466.33 97.5,-466.33"/>
+</g>
+<!-- create_vm -->
+<g id="node14" class="node">
+<title>create_vm</title>
+<path fill="none" stroke="black" d="M140.12,-381.4C140.12,-381.4 47.88,-381.4 47.88,-381.4 41.88,-381.4 35.88,-375.4 35.88,-369.4 35.88,-369.4 35.88,-357.4 35.88,-357.4 35.88,-351.4 41.88,-345.4 47.88,-345.4 47.88,-345.4 140.12,-345.4 140.12,-345.4 146.12,-345.4 152.12,-351.4 152.12,-357.4 152.12,-357.4 152.12,-369.4 152.12,-369.4 152.12,-375.4 146.12,-381.4 140.12,-381.4"/>
+<text xml:space="preserve" text-anchor="middle" x="94" y="-366.7" font-family="Arial" font-size="11.00">5. Запускает ВМ</text>
+<text xml:space="preserve" text-anchor="middle" x="94" y="-353.5" font-family="Arial" font-size="11.00">(2 vCPU, 2 ГБ RAM)</text>
+</g>
+<!-- create_cloudinit&#45;&gt;create_vm -->
+<g id="edge13" class="edge">
+<title>create_cloudinit-&gt;create_vm</title>
+<path fill="none" stroke="black" d="M94,-417.98C94,-417.98 94,-393.33 94,-393.33"/>
+<polygon fill="black" stroke="black" points="97.5,-393.33 94,-383.33 90.5,-393.33 97.5,-393.33"/>
+</g>
+<!-- get_ip -->
+<g id="node15" class="node">
+<title>get_ip</title>
+<path fill="none" stroke="black" d="M152.04,-308.4C152.04,-308.4 35.96,-308.4 35.96,-308.4 29.96,-308.4 23.96,-302.4 23.96,-296.4 23.96,-296.4 23.96,-284.4 23.96,-284.4 23.96,-278.4 29.96,-272.4 35.96,-272.4 35.96,-272.4 152.04,-272.4 152.04,-272.4 158.04,-272.4 164.04,-278.4 164.04,-284.4 164.04,-284.4 164.04,-296.4 164.04,-296.4 164.04,-302.4 158.04,-308.4 152.04,-308.4"/>
+<text xml:space="preserve" text-anchor="middle" x="94" y="-293.7" font-family="Arial" font-size="11.00">6. Получает IP по DHCP</text>
+<text xml:space="preserve" text-anchor="middle" x="94" y="-280.5" font-family="Arial" font-size="11.00">(192.168.122.178)</text>
+</g>
+<!-- create_vm&#45;&gt;get_ip -->
+<g id="edge14" class="edge">
+<title>create_vm-&gt;get_ip</title>
+<path fill="none" stroke="black" d="M94,-344.98C94,-344.98 94,-320.33 94,-320.33"/>
+<polygon fill="black" stroke="black" points="97.5,-320.33 94,-310.33 90.5,-320.33 97.5,-320.33"/>
+</g>
+<!-- save_state -->
+<g id="node16" class="node">
+<title>save_state</title>
+<path fill="none" stroke="black" d="M146.54,-235.4C146.54,-235.4 41.46,-235.4 41.46,-235.4 35.46,-235.4 29.46,-229.4 29.46,-223.4 29.46,-223.4 29.46,-211.4 29.46,-211.4 29.46,-205.4 35.46,-199.4 41.46,-199.4 41.46,-199.4 146.54,-199.4 146.54,-199.4 152.54,-199.4 158.54,-205.4 158.54,-211.4 158.54,-211.4 158.54,-223.4 158.54,-223.4 158.54,-229.4 152.54,-235.4 146.54,-235.4"/>
+<text xml:space="preserve" text-anchor="middle" x="94" y="-220.7" font-family="Arial" font-size="11.00">Сохраняет состояние</text>
+<text xml:space="preserve" text-anchor="middle" x="94" y="-207.5" font-family="Arial" font-size="11.00">в terraform.tfstate</text>
+</g>
+<!-- get_ip&#45;&gt;save_state -->
+<g id="edge15" class="edge">
+<title>get_ip-&gt;save_state</title>
+<path fill="none" stroke="black" d="M94,-271.98C94,-271.98 94,-247.33 94,-247.33"/>
+<polygon fill="black" stroke="black" points="97.5,-247.33 94,-237.33 90.5,-247.33 97.5,-247.33"/>
+</g>
+<!-- show_outputs -->
+<g id="node17" class="node">
+<title>show_outputs</title>
+<path fill="none" stroke="black" d="M154.5,-162.4C154.5,-162.4 33.5,-162.4 33.5,-162.4 27.5,-162.4 21.5,-156.4 21.5,-150.4 21.5,-150.4 21.5,-138.4 21.5,-138.4 21.5,-132.4 27.5,-126.4 33.5,-126.4 33.5,-126.4 154.5,-126.4 154.5,-126.4 160.5,-126.4 166.5,-132.4 166.5,-138.4 166.5,-138.4 166.5,-150.4 166.5,-150.4 166.5,-156.4 160.5,-162.4 154.5,-162.4"/>
+<text xml:space="preserve" text-anchor="middle" x="94" y="-147.7" font-family="Arial" font-size="11.00">Выводит outputs:</text>
+<text xml:space="preserve" text-anchor="middle" x="94" y="-134.5" font-family="Arial" font-size="11.00">vm_name, vm_ip_address</text>
+</g>
+<!-- save_state&#45;&gt;show_outputs -->
+<g id="edge16" class="edge">
+<title>save_state-&gt;show_outputs</title>
+<path fill="none" stroke="black" d="M94,-198.98C94,-198.98 94,-174.33 94,-174.33"/>
+<polygon fill="black" stroke="black" points="97.5,-174.33 94,-164.33 90.5,-174.33 97.5,-174.33"/>
+</g>
+<!-- delete_all -->
+<g id="node18" class="node">
+<title>delete_all</title>
+<path fill="none" stroke="black" d="M152.65,-52C152.65,-52 35.35,-52 35.35,-52 29.35,-52 23.35,-46 23.35,-40 23.35,-40 23.35,-28 23.35,-28 23.35,-22 29.35,-16 35.35,-16 35.35,-16 152.65,-16 152.65,-16 158.65,-16 164.65,-22 164.65,-28 164.65,-28 164.65,-40 164.65,-40 164.65,-46 158.65,-52 152.65,-52"/>
+<text xml:space="preserve" text-anchor="middle" x="94" y="-37.3" font-family="Arial" font-size="11.00">Удаляет все 5 ресурсов</text>
+<text xml:space="preserve" text-anchor="middle" x="94" y="-24.1" font-family="Arial" font-size="11.00">в обратном порядке</text>
+</g>
+<!-- show_outputs&#45;&gt;delete_all -->
+<g id="edge17" class="edge">
+<title>show_outputs-&gt;delete_all</title>
+<path fill="none" stroke="black" stroke-dasharray="5,2" d="M94,-126.17C94,-126.17 94,-63.77 94,-63.77"/>
+<polygon fill="black" stroke="black" points="97.5,-63.77 94,-53.77 90.5,-63.77 97.5,-63.77"/>
+<text xml:space="preserve" text-anchor="middle" x="127.25" y="-95.8" font-family="Times,serif" font-size="14.00">по команде</text>
+</g>
+</g>
+</svg>
